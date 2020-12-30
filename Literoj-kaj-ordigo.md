@@ -19,4 +19,4 @@ En la dosiero cfg/ordigo2.xml estas reguloj por tiuj lingvoj, kiuj devias de ord
 
 Kelkaj lingvoj havas specialajn literojn/signojn, kiuj ne validas kiel literoj. Tiujn ni donas ekze per `ignorendaj="เแโใไ"` en la taja. La `nomo` de ĉiu ĉapitro estas mallonga latinlitera identigilo, kiu aperas en la dosiernomo de la indekso, do la dosiero `lx_bg_b` enhavas la vortoj de la cirila `б`. Ĉar ni komparas la vortkomencon kun la tuta grupo, sen atenti poiziciojn, por literkombinoj de n>1 necesas divida signo, ni uzas kutime komon, se tio ne uziĝas kiel litero en tiu lingvo.
 
-Aziaj lingvoj kun silaba strukturo ofte havbas konsiderinde pli komplikajn regulojn. Ni ne povas komplete realigi ilin momente, sed helpas nin per elturnoj kiom eble - vd. ekz-e la tibetan. Iam poste necesos aldoni algoritmon taŭgan por silabe organizitaj lingvoj.
+Aziaj lingvoj kun silaba strukturo ofte havas konsiderinde pli komplikajn regulojn. Ni ne povas komplete realigi ilin momente, sed helpas nin per elturnoj kiom eble - vd. ekz-e la tibetan. Iam poste necesos aldoni algoritmon taŭgan por silabe organizitaj lingvoj.
