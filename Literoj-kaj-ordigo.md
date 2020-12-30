@@ -21,4 +21,4 @@ Kelkaj lingvoj havas specialajn literojn/signojn, kiuj ne validas kiel literoj. 
 
 Aziaj lingvoj kun silaba strukturo ofte havas konsiderinde pli komplikajn regulojn. Ni ne povas komplete realigi ilin momente, sed helpas nin per elturnoj kiom eble - vd. ekz-e la tibetan. Iam poste necesos aldoni algoritmon taŭgan por silabe organizitaj lingvoj.
 
-La ordo de vortoj ene indekso ĉapitro uzas laŭeble la enkonstruitaj regulojn de Javo resp. Saxon-transformilo. Sed por kelkaj lingvoj ni difinis proprajn Javo-klasojn por aldoni mankantajn regulojn. Ili estas en la dosierujo `voko-formiko/jav/de/steloj/respiro/`.
+La ordo de vortoj ene de indekso ĉapitro uzas laŭeble la enkonstruitaj regulojn de Javo resp. Saxon-transformilo. Sed por kelkaj lingvoj ni difinis proprajn Javo-klasojn por aldoni mankantajn regulojn. Ili estas en la dosierujo `voko-formiko/jav/de/steloj/respiro/`.
