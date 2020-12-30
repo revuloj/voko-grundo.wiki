@@ -1,0 +1,22 @@
+Por redaktado kaj kreado de indeksoj necesas informi la programojn pri la apartaĵoj de la lingvoj.
+
+
+## Redaktado per liternomoj
+
+La redaktiloj permesas aldoni kaj redakti lingvojn kun nelatina alfabeto aŭ specialaj literoj ankaŭ per
+ordinara angleca klavaro uzante simbolajn nomojn de literoj, vd. [Literoj kaj ordigo](https://revuloj.github.io/temoj/ordigo)
+
+Tiuj liternomoj estas difinitaj en `dtd/vokosgn.dtd kaj cfg/literoj.xml`. Sed ili estas ankaŭ parto de la kodo de
+redaktiloj `voko-cetonio/pro/voko_entities.pl` - kreita per `pro/loaddtd.pl:dtd2pl_entities` kaj `voko-grundo/jsc/voko_entities.js` - kreita per la sama Porologprogramo, sed predikato `dtd2json_entities`.
+
+La supre menciita dokumento Literoj kaj ordigo estas kreita el `cfg/ordigo2.xml` per XSL-transformo, vd. `voko-formiko/ant/medio.xml:med-dok`.
+
+## Vortlistoj kaj indeksaj ĉapitroj
+
+Por aranĝi la indeksojn laŭ literoj necesas difini kiuj vortoj apartenas al kiuj literoj. Multaj lingvoj evoluis specialajn regulojn por tio. Ekz-e en la kimra la vortoj kun "ch" en la komenco aperas en aparta ĉapitro, en la germana vortoj kun "ä" estas enordigitaj sub la litero "a", dum en Esperanto "ĉ" formas apartan ĉapitron de "c".
+
+En la dosiero cfg/ordigo2.xml estas reguloj por tiuj lingvoj, kiuj devias de ordinara angla/latina/askia ĉapitrigo. Por ĉiu speciale agordita lingvo estas la listo de ĉapitraj literoj kaj por ĉiu ĉapitro litero la listo de vortaj literoj, kiu apartenas tien - aŭ litergrupoj kiel la supre meniccita "ch". Por informi, kiom da literoj en la vortkomenco necesas kompari aldoniĝas jen `n="2"` aŭ `n="3"` al la grupo. Krome ni devas informi pri la escepto de "ch" en la ĉapitro "c" per `minus="ch"`.
+
+Kelkaj lingvoj havas specialajn literojn/signojn, kiuj ne validas kiel literoj. Tiujn ni donas ekze per `ignorendaj="เแโใไ"` en la taja. La `nomo` de ĉiu ĉapitro estas mallonga latinlitera identigilo, kiu aperas en la dosiernomo de la indekso, do la dosiero `lx_bg_b` enhavas la vortoj de la cirila `б`. Ĉar ni komparas la vortkomencon kun la tuta grupo, sen atenti poiziciojn, por literkombinoj de n>1 necesas divida signo, ni uzas kutime komon, se tio ne uziĝas kiel litero en tiu lingvo.
+
+Aziaj lingvoj kun silaba strukturo ofte havbas konsiderinde pli komplikajn regulojn. Ni ne povas komplete realigi ilin momente, sed helpas nin per elturnoj kiom eble - vd. ekz-e la tibetan. Iam poste necesos aldoni algoritmon taŭgan por silabe organizitaj lingvoj.
