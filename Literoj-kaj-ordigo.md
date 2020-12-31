@@ -6,6 +6,10 @@ Por redaktado kaj kreado de indeksoj necesas informi la programojn pri la aparta
 La redaktiloj permesas aldoni kaj redakti lingvojn kun nelatina alfabeto aŭ specialaj literoj ankaŭ per
 ordinara angleca klavaro uzante simbolajn nomojn de literoj, vd. [Literoj kaj ordigo](https://revuloj.github.io/temoj/ordigo)
 
+>   Ĝis 2020 ni uzis ankoraŭ la versi-administran programon CVS, kiu ne subtenas unikodon. Ankaŭ retpoŝt-serviloj 
+>   kaj redaktiloj en pli fruaj jaroj ofte havis problemojn pri ĝi. Kun la transiro al versisistemo Git nun
+>   ne plu estas deviga motivo teni la fonto-tekstojn askiaj krom la supre menciita subteno de redaktado per ordinara klavaro. 
+
 Tiuj liternomoj estas difinitaj en `dtd/vokosgn.dtd kaj cfg/literoj.xml`. Sed ili estas ankaŭ parto de la kodo de
 redaktiloj `voko-cetonio/pro/voko_entities.pl` - kreita per `pro/loaddtd.pl:dtd2pl_entities` kaj `voko-grundo/jsc/voko_entities.js` - kreita per la sama Porologprogramo, sed predikato `dtd2json_entities`.
 
