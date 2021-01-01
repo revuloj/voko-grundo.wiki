@@ -26,3 +26,11 @@ Kelkaj lingvoj havas specialajn literojn/signojn, kiuj ne validas kiel literoj. 
 Aziaj lingvoj kun silaba strukturo ofte havas konsiderinde pli komplikajn regulojn. Ni ne povas komplete realigi ilin momente, sed helpas nin per elturnoj kiom eble - vd. ekz-e la tibetan. Iam poste necesos aldoni algoritmon taŭgan por silabe organizitaj lingvoj.
 
 La ordo de vortoj ene de indeksa ĉapitro uzas laŭeble la enkonstruitajn regulojn de Javo resp. Saxon-transformilo. Sed por kelkaj lingvoj ni difinis proprajn Javo-klasojn por aldoni mankantajn regulojn. Ili estas en la dosierujo `voko-formiko/jav/de/steloj/respiro/`.
+
+## Necesaj paŝoj post ŝanĝoj en la ordigo de lingvo-indeksoj
+
+Se oni ŝanĝas resp. aldonas por iu lingvo ordigajn regulojn, tio okazas en `voko-grundo`. Por ke la ŝanĝoj aperu ankaŭ en la publika servo ĉe `reta-vortaro.de` necesas pluraj pliaj pasoj:
+
+- post aktualigo de voko-grundo ĉe Github oni devas rekrei novan procezujon voko-formiko. Plej facile oni atingas tion per puŝo de ŝanĝeto. Oni ekz-e povas aldoni spaceton en Dockerfile kaĵ pusi tion al Github. Rekreiĝas nova `docker`-procezujo voko-formiko sed kun la etikedo `latest`. Por ke ĝi uziĝu por la nokta aktualigo oni devas ŝanŧi la uzatan etikedon en `revo-fonto/.github/workflows/nightly-revo-update.yml` de `stabila`al `latest`.
+- nur ŝanĝoj kaŭzitaj de diferencoj en la dosieroj (artikoloj kaj agordoj) sub revo-fonto kaŭzas ankaŭ aktualigojn ĉe `reta-vortaro.de`. Do en la komenco oni devas rekalkuli la indeksojn loke, ekz-e per `revo-medioj/formikujo` rulante tie `formiko inx-tuto` kaj kopii la rezultajn indeksojn de la ŝanĝita lingvo kaj la lingvoliston `revo/inx/_lng.html` mane al la pulbika servilo
+- kiam aldonoj de tradukoj aŭtomate aktualiĝas en la indeksoj kaj ĉio funkciadas glate nokton post nokto, oni movu la Git-markon `stabila` ĉe voko-formiko al la lasta stato, t.e. `master/HEAD` kaj reŝanĝu en la skripto `nightly-revo-update.yml` la etikedon al `stabila`.
