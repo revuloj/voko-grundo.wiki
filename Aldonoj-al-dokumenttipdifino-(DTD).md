@@ -9,3 +9,4 @@ Aldonoj al dokumenttipdifino estas iom tiklaj, resp. antaŭ uzi novajn liternomo
   - en `voko-grundo` per `npm run build:codec && npm run build:js`. Tio kreas novan `voko_entities.js` kaj `revo-{eldono}-min.js`, kiun vi kopiu al la servilo (post testado) sub `revo/jsc/`
   - per tiu paŝo ankaŭ kreiĝas `voko_entities.pm`, kiun necesas kopii al `voko-araneo/cgi/perllib/revo` resp. sur la servilon: `files/perllib/revo/voko_entities.pm` (ĝi estas uzata de `cgi/vokosubmx.pl` por akcepti kaj enkodigi redaktojn)
   - en voko-cetonio: `swipl -g dtd2pl_entities loaddtd.pl` - tio kreas voko_entities.pl, kion necesas kopii kaj aktualigi en Subversion, kaj de tie en la redaktiloj testa kaj ĉefa ĉe revaj.steloj.de
+7. Refaru la procezujon `voko-akrido` en Github puŝante al ties arĥivo, kiu uzas DTD por transformi XML al simpla HTML por analizi la artikolojn de Revo.
