@@ -6,6 +6,6 @@ Aldonoj al dokumenttipdifino estas iom tiklaj, resp. antaŭ uzi novajn liternomo
 4. Refaru la procezujon `voko-formiko` en Github puŝante al ties arĥivo, kiu uzas DTD por transformi XML al la retpaĝoj
 5. Adaptu IMAGE_TAG en la agoj de `revo-fonto/.github` de `stabila` al `latest`por ekuzi la novan procezujon voko-formiko (post kiam ĉio regule funkcias, ŝovu la markon `stabila` al HEAD kaj reŝanĝu IMAGE_TAG en la ago-skriptoj).
 6. Faru novajn kodilojn-malkodilojn por la redaktiloj:
-  - en `voko-grundo` per `npm run build:codec && npm run build:js`. Tio kreas novan voko_entities.js kaj revo-{eldono}-min.js, kiun vi kopiu al la servilo (post testado) sub revo/jsc/
+  - en `voko-grundo` per `npm run build:codec && npm run build:js`. Tio kreas novan `voko_entities.js` kaj `revo-{eldono}-min.js`, kiun vi kopiu al la servilo (post testado) sub `revo/jsc/`
   - per tiu paŝo ankaŭ kreiĝas voko_entities.pm, kion necesas kopii al `voko-araneo/cgi/perllib/revo` resp. sur la servilon: `files/perllib/revo/voko_entities.pm`
   - en voko-cetonio: `swipl -g dtd2pl_entities loaddtd.pl` - tio kreas voko_entities.pl, kion necesas kopii kaj aktualigi en Subversion, kaj de tie en la redaktiloj testa kaj ĉefa ĉe revaj.steloj.de
