@@ -2,7 +2,7 @@ Aldonoj al dokumenttipdifino estas iom tiklaj, resp. antaŭ uzi novajn liternomo
 
 1. voko-grundo/dtd/voko*.dtd
 2. kopio en [Subversion](https://sourceforge.net/p/retavortaro/code/HEAD/tree/trunk/dtd/) - momente la retpoŝta radaktoservo kaj la Prologa redaktilo ankoraŭ baziĝas sur ĝi
-3. Refaru `voko-afido` en Gihub puŝante al ties arĥivo - la Github-agoj en `revo-fonto/.github` uzas sian kopion de DTD por kontroli la sintakson de submetoj
+3. Refaru `voko-afido`-n en Github puŝante al ties arĥivo - la Github-agoj en `revo-fonto/.github` uzas sian kopion de DTD por kontroli la sintakson de submetoj
 4. Refaru `voko-formiko` en Github puŝante al ties arĥivo, kiu uzas DTD por transformi XML al la retpaĝoj
 5. Adaptu IMAGE_TAG en la agoj de `revo-fonto/.github` de `stabila` al `latest`por ekuzi la novan procezujon voko-formiko (post kiam ĉio regule funkcias, ŝovu la markon `stabila` al HEAD kaj reŝanĝu IMAGE_TAG en la ago-skriptoj).
 6. Faru novajn kodilojn-malkodilojn por la redaktiloj:
